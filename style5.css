@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --teal: #0E4C5F;
+    --gold: #FFB703;
+    --dark: #222;
+}
+
+/* NAVBAR */
+nav {
+    background: var(--teal);
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav{
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.logo {
+    color: white;
+    font-size: 1.6rem;
+    font-family: 'Pacifico', cursive;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.btn-call {
+    background: var(--gold);
+    color: black !important;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+    height: 75vh;
+    background: linear-gradient(rgba(48, 196, 215, 0.85), rgba(15, 106, 134, 0.85)),
+    url("https://images.unsplash.com/photo-1554118811-1e0d58224f24");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.highlight {
+    color: var(--gold);
+}
+
+/* MENU */
+.container {
+    padding: 60px 6%;
+    text-align: center;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.menu-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* CELEBRATION */
+.celebration {
+    background: var(--teal);
+    color: white;
+    padding: 60px 6%;
+    text-align: center;
+}
+
+.book-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: white;
+    color: var(--teal);
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+    background: var(--dark);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+/* OUR AMBIENCE */
+.gallery {
+    padding: 60px 6%;
+    text-align: center;
+    background-color: #056c88;
+}
+
+.gallery h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #e6e9eb;
+}
+
+.gallery img {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    border-radius: 18px;
+    box-shadow:7px 20px 40px rgb(14 13 13 / 97%)
+}
